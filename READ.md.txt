@@ -1,0 +1,44 @@
+# Global Exchange - Conversor de Moedas
+
+## Descrição
+Este projeto foi desenvolvido em C# como atividade prática de IHC & UX no Console.
+
+O sistema realiza a conversão de valores em reais (R$) para dólares (US$), simulando uma experiência mais amigável e realista para o usuário no terminal.
+
+## Funcionalidades
+- Entrada do valor em reais
+- Entrada da cotação do dólar
+- Conversão automática de moeda
+- Exibição do resultado com 2 casas decimais
+- Tratamento de erro para entradas inválidas
+- Simulação de carregamento do sistema
+
+## Heurísticas de UX Aplicadas
+
+### 1. Visibilidade do Status do Sistema
+O sistema mostra mensagens como:
+- Conectando ao Banco Central
+- Calculando taxas
+
+Foi utilizado `Thread.Sleep()` para simular processamento.
+
+### 2. Prevenção de Erros
+Foi utilizado `try-catch` para impedir que o sistema feche por erro de digitação.
+
+### 3. Estética e Design Minimalista
+O sistema usa:
+- título formatado
+- cores
+- separadores
+- resultado destacado
+
+## Tecnologias Utilizadas
+- C#
+- .NET 8
+- Visual Studio
+
+## Evidência
+- `evidencia-final.png`
+
+## Autor
+Gabriel Ribeiro de Oliveira
